@@ -1,4 +1,4 @@
-### Acerca de mi proyecto:
+## Acerca de mi proyecto:
 
 La empresa de comercio electrónico Store 1 está preparando el lanzamiento de un nuevo Programa de Fidelización de Clientes. Para ello, en este proyecto analizamos su base de clientes y nos aseguramos de que los datos estén completos, limpios y organizados.
 Diseñamos campañas personalizadas y optimizamos futuras acciones de marketing. Segmentamos a los clientes según variables como la edad, el historial de compras y las categorías de productos adquiridos.
