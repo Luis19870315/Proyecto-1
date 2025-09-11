@@ -7,5 +7,5 @@ Como miembro del equipo de análisis, revisamos y transformamos una muestra de l
 - Limpiamos los perfiles de los clientes.
 - Estandarizamos nombres y edades.
 - Calculamos el gasto total por cliente.
-- Validar la consistencia de los datos y corregir errores.
+- Validamos la consistencia de los datos y corregir errores.
 - Preparamos los datos para generar indicadores de negocio (KPIs).
